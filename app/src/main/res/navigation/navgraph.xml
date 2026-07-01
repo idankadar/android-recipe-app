@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navgraph"
+    app:startDestination="@id/fragmentlogin">
+
+    <fragment
+        android:id="@+id/fragmentlogin"
+        android:name="com.example.registration.Fragments.loginfragment"
+        android:label="fragment_one"
+        tools:layout="@layout/fragment_loginfragment" >
+        <action
+            android:id="@+id/action_fragmentlogin_to_fragmentTwo2"
+            app:destination="@id/fragmentTwo2" />
+        <action
+            android:id="@+id/action_fragmentlogin_to_fragmentThree"
+            app:destination="@id/fragmentThree" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragmentTwo2"
+        android:name="com.example.registration.Fragments.FragmentTwo"
+        android:label="fragment_two"
+        tools:layout="@layout/fragment_two" >
+        <action
+            android:id="@+id/action_fragmentTwo2_to_fragmentOne2"
+            app:destination="@id/fragmentlogin" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragmentThree"
+        android:name="com.example.registration.Fragments.FragmentThree"
+        android:label="fragment_three"
+        tools:layout="@layout/fragment_three" />
+</navigation>

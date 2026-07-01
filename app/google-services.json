@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "22902594546",
+    "project_id": "chipopoproject-173b4",
+    "storage_bucket": "chipopoproject-173b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22902594546:android:4477d6aaa47d3a78d0696b",
+        "android_client_info": {
+          "package_name": "com.example.registration"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIfBmxxHQ-Yvq4iJgTeD3IPleyKT8vgXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
